@@ -220,6 +220,7 @@
 #     print("hello world")
 
 
+
 #QUESTION 2
 
 # num = int(input("enter the number = "))
@@ -227,6 +228,7 @@
 # for i in range(1,num+1,1):
 #     print(i)
  
+
 
 #QUESTION 3
 
@@ -245,12 +247,14 @@
 #     print("hello world")
 
 
+
 #QUESTION 5
 
 # n = int(input("tell your number = "))
 
 # for i in range (1,n+1):
 #     print(i)
+
 
 
 #QUESTION 6
@@ -261,12 +265,14 @@
 #      print(i)
 
 
+
 #QUESTION 7
 
 # n = int(input("tell your number = "))
 
 # for i in range (1,11,):
 #       print(f"{n} x {i} =  {i*n} ")
+
 
 
 #QUESTION 8
@@ -278,6 +284,7 @@
 # print(sum)
 
 
+
 #QUESTION 9
 
 # n = int(input("enter the number = "))
@@ -285,6 +292,7 @@
 # for i in range (1,n+1):
 #     sum = sum * i
 # print(f"{n}! = {sum}")
+
 
 
 #QUESTION 10
@@ -302,6 +310,7 @@
 # print(f"odd = {odd}")
 
 
+
 #QUESTION 11
 
 # n = int(input("enter the number = "))
@@ -311,6 +320,7 @@
 #     print(sum)
 
 
+
 #QUESTION 12
 
 # n = int(input("enter the number = "))
@@ -318,6 +328,7 @@
 # for i in range(n,0,-1):
 #     sum = i*"*"
 #     print(sum)
+
 
 
 # #QUESTION 13
@@ -333,6 +344,7 @@
 
 # Outer loop rows ke liye hai
 # Ye loop 1 se 5 tak chalega
+
 
 
 # for i in range(1, 6):
@@ -361,6 +373,7 @@
 #      print(i*"*")
 
 
+
 #QUESTION 15
 
 # n = int(input("enter the number = "))
@@ -370,6 +383,7 @@
 # print(sum) 
 
 
+
 #QUESTION 16
 
 # n = int(input("enter the number = "))
@@ -377,6 +391,7 @@
 # for i in range(1,n+1,):
 #     sum *= i
 # print(sum)
+
 
 
 #QUESTION 17
@@ -393,6 +408,7 @@
 # print(f"odd number = {odd}")
 
 
+
 #question 18
 
 # n = int(input("enetr the number = "))
@@ -400,6 +416,7 @@
 # for i in range(1,11):
 #     print(f"{n} x {i} = {n*i}")
  
+
 
 #question 19
 
@@ -410,6 +427,7 @@
 #         print(f"{i} is divided by both 3 and 5")
   
 
+
 #QUESTION 20
 
 # n = int(input("enter the number = "))
@@ -417,6 +435,7 @@
 # for i in range(1,n):
 #     if n%i==0:
 #         print(i)
+
 
 
 #QUESTION 21
@@ -427,6 +446,7 @@
 #     if n % i == 0:
 #       sum = sum + i
 # print(sum)
+
 
 
 #QUESTION 22
@@ -637,6 +657,56 @@
 # print(sum)
 
 
+# n = int(input("enter the number "))
+# for i in range(n , 0 ,-1):
+#     if n%i== 0:
+#         print(i)
+
+# num = (4 , 7 , 1 , 9 , 3, 2 , 8 , 10)
+# largest = None
+# smallest = None
+
+
+# n = (5 , 10 , 15 , 20 , 0)
+# sum = 0
+# count = 0
+# for i in n:
+#     if i > 0:
+#         sum += i
+    
+#         count +=1
+# print(f"sum {sum}")
+# print(f"count {count}")
+
+
+# n = int(input("enter the number = "))
+# rev = 0
+
+# while n > 0:
+#     last = n % 10
+#     n = n // 10
+#     rev = rev * 10 + last
+# print (rev )
+
+
+# n = int(input("enetr the number = "))
+# sum = 0
+# count=0
+
+# for i in range(1,n+1):
+#         if i % n == 0:
+#             count +=1
+# if count == 2:
+#         sum = sum +i
+#         print(f"prime number {j}")
+#         print(f"sum prime number {sum}")
+
+
+
+
+
+
+
 #                                                        PRACTICE QUESTION
 
 
@@ -713,17 +783,468 @@
 #     print(f"{n} not perfect number ")
 
 
-#Write your Code
-n = 12
-n1 = 18
-sum = 0
-for i in range(1, n1+1):
-    if n % i == 0 and n1 % i ==0:
-        sum = sum + i
+# #Write your Code
+# n = 12
+# n1 = 18
+# sum = 0
+# for i in range(1, n1+1):
+#     if n % i == 0 and n1 % i ==0:
+#         sum = sum + i
         
-    print (sum)
+#     print (sum)
 
 
 
 
+
+# pin = 1234
+# attempts = 0
+
+# for i in range (1,4):
+    
+#  if attempts <= 3:
+#     u_pin = int(input("entered your pin "))
+#     if u_pin == pin:
+#         print("access granted")
+#         print("welcome to your account")
+
+#     elif pin != u_pin:
+#         print("incorrect pin ")
+#         attempts += 1
+#         if attempts == 3:
+#          print("card blocked")
+#          print("please contect your bank ")
+
+
+
+
+#-------------------------------------------------------------list-------------------------------------------------------
+
+
+#1  Print positive and negative elements of an List
+
+# n = [10, 20, -30, -40, 50, -60]
+# positive = []
+# negative = []
+# for i in n:
+#     if i>0:
+#         positive.append(i)
+#     else:
+#         negative.append(i)
+# print(f"positive = {positive}")
+# print(f"negative = {negative}")
+
+
+#2 Print list in ascending or descending order
+
+# n = [20, 40, 10, 30, 50, 70, 60]       #    -         nhi             -
+
+
+# for i in range(len(n)):
+#     for j in range(i+1,len(n)):
+#         if n[i] > n[j]:
+#             n[i] , n[j] = n[j] , n[i]
+            
+# print(n)
+
+
+
+
+
+
+#3 Accept size n from user and create a n size List then take n inputs into the and finally 
+#  Print the sum of all elements in the List in the following manner
+#  10 + 20 + 30 = 60
+
+# n = int (input("enter the size of the list "))
+
+# l = []
+
+# sum = 0
+
+# for i in range(n):
+#     element = int(input("enter the element of list "))
+#     l.append(element)
+
+
+# for j in l:
+#         sum += j
+
+# print(f"sum = {sum}")
+
+
+#4 Mean of List elements.
+
+# n = [10, 20, 30]
+
+# count = 0
+# sum = 0
+# for i in (n):
+#     count +=1
+#     sum += i
+# print(f"mean {int(sum / count)}")
+
+
+#5 Find the greatest element and print its index too.
+#   {2, 96, 69, 77, 145, 20} = Max element = 145 found at 4 index
+
+# n =[2, 96, 69, 77, 145, 20]
+# largest = n[0]   
+
+
+# for i in range(len(n)):
+#     if largest < n[i]:
+#         largest = n[i]
+# print(f"{largest} at index {i} ")       ------------------ daout --------------------
+
+
+
+#6) Find the smallest element and print its index too.
+#   {2, 96, 69, 77, 145, 20} = Min element = 2 found at 0 index
+
+# n = [2, 96, 69, 77, 145, 20]
+# smallest = n[0]
+# index = len(n)
+# for i in range(len(n)):
+#     if smallest > n[i]:
+#         smallest = i
+# print(f"smallest {smallest} at index ")  ----------------- same --------------------
+        
+
+
+
+
+
+
+
+
+
+
+
+
+##-------------------------------------------------------phaltu question-----------------------------------------------
+#1. union -> sare element between you set
+
+
+#4. symmetric_difference -> commen elements ko chodh 
+
+# s1 = {1, 2, 3, 4, 5}
+# s2 = {1, 2, 6, 7, 8}
+# # print(f"union of set 1 and set 2 is {s1.union(s2)}")
+# # print(f"union of set 1 and set 2 is {s1.difference(s2)}")
+# # print(f"union of set 2 and set 1 is {s2.difference(s1)}")
+# # print(f"symmetric difference between set1 and set2 {s1. symmetric_difference(s2) } ")
+
+
+
+# l = [1, 2, 1, 2, 1, 3, 3, 3, 4, 5, 6, 7]
+# s = set()
+
+# for i in l:
+#     s.add(i)
+# print(s)
+
+
+
+
+#-------------------------------------------------function practice ------------------------------------
+
+# def greatest(a , b):
+#     if a > b :
+#         print(f"{a} is greater then {b}")
+#     elif a < b :
+#         print(f"{a} is smaller then {b}")
+#     else:
+#         print("both are equal")
+# greatest(21 ,25)
+
+    
+# def greet():
+#     return "hello world"
+# print(greet())
+
+
+
+# def add(a , b):
+#     return a+b
+# print(add(21,20))
+
+
+# def add(name):
+#     return f"hello {name}"
+# print(add("rohit"))
+
+
+# def greet(name):
+#     return f"good morning {name} sir"
+# print(greet("Rohit Sagoriya"))
+
+
+
+# def add(a:str , b:int):
+#     return a*b
+# print(add("a", 8 ))
+
+
+# def fact(n):
+#     sum = 1
+
+#     for i in range(n,0,-1):
+#         sum = sum * i
+#     return( sum)
+    
+# print(fact(5))
+
+
+# def paillendrome(n):
+#     copy = n
+#     p = 0
+#     while n > 0:
+#         last = n % 10
+#         p = p * 10 + last
+#         n = n // 10
+#     if copy == p:
+#         return("n in paillindrome")
+#     else:
+#         return("n is not paillindrome ")
+# print(paillendrome(n = 12221))
+
+
+
+'''-----------------------------------recusion--------------------------------------------------------------------------'''
+
+
+# def info(num):
+#     if num == 1:
+#         return 1
+#     else:
+#         return num * info(num - 1)
+# print(info(5))
+
+# def info(n):
+#     if n == 0:
+#         return 1
+#     else:
+#         print(n)
+#         info(n-1)
+# info(5)
+ 
+
+# def num(n):
+#     if n == 0 :
+#         return
+#     num(n-1)
+#     print(n)
+# num(5)
+
+# def num(n):
+#     if n == 1:
+#         return 1
+#     else:
+#         return n + num(n-1)
+    
+# print(num(5))
+
+
+# def num(n):
+#     if n == 1:
+#         return 1
+#     else:
+#         last = n % 10
+#         return last + num( n // 10)
+        
+# print(num(1234)) 
+
+
+
+
+
+
+
+
+
+
+# backup
+
+
+# n = []
+# b = list()
+# c = [1,2,3]
+
+# n = [10,20,30,40,50]
+# b = n[-1:-6:-1]
+# print (b)
+
+
+# # or
+# n = [10,20,30,40,50]
+# d = []
+# for i in range(len(n),-1)
+
+
+# # n = [10,20,30,40,50]
+# # n[1] = 10
+# # print(n)
+
+# # n = [10,20,30,40,50]
+# # n.append(100)
+# # print(n)
+
+
+# # n = [10,20,30,40,50]
+# # n.insert(1,10)
+# # print(n)
+
+# n = [10,20,30,40,50]
+# b = [10,20,30,40,50]
+# n.extend(b)
+# print(n)
+
+
+
+# n = [10,20,30,40,50]
+# n.remove(10)
+# print(n)
+
+# n = [10,20,30,40,50]
+# n.clear()
+# print(n)
+
+# n = [10,20,30,40,50]
+# del(n)
+# print(n)
+
+
+# n = [10,20,30,40,50]
+# print(sum(n))
+
+
+# def ss(name):
+#     return(len(name))
+# print(ss("python"))
+
+#-----------------------------------------test practice------------------------------------------
+
+# armstrong number
+
+# n = int(input("enter the number = "))
+
+# ams = n
+# digits = len(str(n))
+# total = 0
+# while n > 0:
+#     last = n % 10
+#     total = total + last ** digits
+#     n = n // 10
+# if total == ams:
+#     print(f"{ams} is armstrong number ")
+
+# else :
+#     print(f"{ams}  not  armstrong number ")
+
+
+# harshad number
+
+# n = int(input("enter the number = "))
+# b = n
+# total = 0
+
+# while n > 0:
+#     last = n % 10
+#     total= total + last
+#     n = n // 10
+# if b % total == 0:
+#     print(f"{b} harshad number")
+# else:
+#     print(f"{b} not harshad number")
+
+
+# leap year
+
+# n = int(input("enter the number = "))
+
+# if n % 4 == 0 or n % 400 == 0:
+#     print(f"{n} this is leaper year")
+# else:
+#     print("not leaper year")
+
+
+
+
+
+
+
+
+
+
+
+
+#----------------------------------------------- test using function-----------------------------------------------
+
+
+# def fact(n):
+#     if n == 0 or n == 1:
+#         return 1
+    
+#     else:
+#         return n * fact(n-1)
+# print(fact(5))
+
+
+# def armstrong(n):
+#     d = n
+#     digit = len(str(n))
+#     total = 0
+#     while n > 0:
+#         last = n % 10
+#         total= total+last ** digit
+#         n = n // 10
+#     if d == total:
+#         print(f"{d} armstrong number")
+#     else:
+#         print(f"not a armstrong number")
+# armstrong(n = 153)
+
+
+# def harshad(n):
+#     d =n
+#     tatal=0
+#     while n > 0:
+#         last = n % 10
+#         tatal = tatal + last
+#         n = n // 10
+#     if d % tatal == 0:
+#         print(f"{d} is harshad number")
+
+#     else:
+#         print(f"{d} not harshad number")
+# harshad(n = 18)
+
+
+# def rev(n):
+#     total = 0
+#     while n > 0:
+#         last = n % 10
+#         total = total*10+last
+#         n = n//10
+#     print(total)
+# rev(n=2654)
+
+
+# def leap(n):
+#     if n % 4 == 0 or n % 400 == 0:
+#         return("leap year")
+#     else:
+#         return("not leap year")
+# print(leap(2021))
+
+
+
+def vowels(n :str):
+    count = 0
+    for i in n:
+        if i in "aeiouAEIOU":
+            count +=1
+    print(count)
+vowels("education")
 
