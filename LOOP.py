@@ -1,3 +1,4 @@
+#this is for loop
 # a = range (50,121,1)
 
 # for i in a:
@@ -261,7 +262,7 @@ print("num is ",num)
 #     sum = sum + last
 # print("num is ",sum)
 
-
+  
 
 
 
@@ -287,7 +288,7 @@ print("num is ",num)
 
 
     
-
+# fibonacci number 
 
 
 
